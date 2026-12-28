@@ -1,5 +1,5 @@
 # Мониторинг серверов DDNet / Teeworlds
-Последнее обновление: 28.12.2026 02:55 МСК
+Последнее обновление: 28.12.2026 08:11 МСК
 
 Источник: [status.tw](https://status.tw) (`api.status.tw/server/list`)
 
@@ -7,53 +7,53 @@
 
 | Название сервера | Карта | Игроки | Команда подключения |
 | :--- | :--- | :---: | :--- |
-| DDNet RUS - Novice | Kobra | 45/127 | `connect 46.174.54.240:8319` |
-| DDNet Brazil - BLOCKER #2 | Blmap4 | 45/127 | `connect 172.233.16.10:8204` |
-| DDNet RUS - Novice | Linear | 44/127 | `connect 46.174.54.240:8420` |
-| TeeFusion RUS / Block / Copy Box | Copy The Box TF | 43/128 | `connect 46.174.48.103:51011` |
-| /*KoG*/ BRA #2 - Hard Gores [kog.tw] | Dreamland | 37/63 | `connect 172.233.25.72:8304` |
-| [A] /*KoG*/ GER3 #9 - Hard Gores [kog.tw] | Real4Taco | 33/63 | `connect 45.141.57.45:8308` |
-| [GER] Blockworlds 2.0 - Block Server - blockworlds.tw | Multeasymap | 32/70 | `connect 152.89.254.113:8304` |
-| DDNet GER - Novice | Linear | 28/127 | `connect 45.141.57.22:8312` |
-| /*KoG*/ BRA #1 - Insane Gores [kog.tw] | Yuslo4Shoyyy | 27/63 | `connect 172.233.25.72:8303` |
-| [X2] МЕДЛЕННЫЙ ГОРЕС / SLOW GORES / RUS1 | ziinox | 26/128 | `connect 37.230.228.124:8401` |
-| [A] /*KoG*/ GER5 #18 - Main Gores [kog.tw] | xRyperion | 24/63 | `connect 45.141.57.199:8320` |
-| DDNet GER - BLOCKER #1 | Copy Love Box | 23/127 | `connect 45.141.57.22:8307` |
-| [A] /*KoG*/ GER3 #11 - Insane Gores [kog.tw] | Ground | 22/63 | `connect 45.141.57.45:8310` |
-| DDNet RUS - Novice | Linear | 22/127 | `connect 46.174.54.240:8336` |
-| /*KoG*/ BRA #3 - Main Gores [kog.tw] | Q-KoG-4 | 22/63 | `connect 172.233.25.72:8305` |
-| DDNet RUS - BLOCKER #1 | Copy Love Box | 21/127 | `connect 46.174.54.240:8299` |
-| TeeUnion / Block / Ja pierdole / #2 | Copy Love Box 2s | 20/127 | `connect 37.230.228.206:8501` |
-| [GER] Blockworlds 2.0 - Block Server - blockworlds.tw | blmapV3ROYAL | 19/75 | `connect 152.89.254.113:8305` |
+| GameUp Copy Love Box | Copy Love Box | 62/64 | `connect 155.212.130.187:8303` |
+| DDNet CHN6 上海 - Novice 简单 | ZeroX | 54/127 | `connect 111.231.57.179:8304` |
+| DDNet RUS - Novice | Linear | 45/127 | `connect 46.174.54.240:8420` |
+| DDNet CHN5 上海 - Novice 简单 | Kobra | 45/127 | `connect 118.25.11.154:8318` |
+| DDNet CHN6 上海 - Oldschool 传统 | Hardcore 3 | 42/127 | `connect 111.231.57.179:8328` |
+| DDNet CHN5 上海 - Moderate 中阶 | oco | 39/127 | `connect 118.25.11.154:8311` |
+| TeeFusion RUS / Block / Copy Box | Copy The Box TF | 37/128 | `connect 46.174.48.103:51011` |
+| DDNet RUS - BLOCKER #2 | Copy Love Box | 37/127 | `connect 46.174.54.240:8301` |
+| DDNet CHN6 上海 - DDmaX.Next 古典 | 3way | 31/127 | `connect 111.231.57.179:8308` |
+| DDNet Chile - Brutal | Simple Down 4 | 27/127 | `connect 38.7.199.218:8308` |
+| DDNet CHN4 上海 - Moderate 中阶 | Conscientious | 26/32 | `connect 43.142.185.61:8305` |
+| DDNet CHN5 上海 - Brutal 高阶 | Chinatown | 26/127 | `connect 118.25.11.154:8317` |
+| /*KoG*/ BRA #3 - Main Gores [kog.tw] | goatschool | 26/63 | `connect 172.233.25.72:8305` |
+| DDNet RUS - Event | 2 Days in the back | 25/127 | `connect 46.174.54.240:8333` |
+| DDNet CHN6 上海 - Moderate 中阶 | Simple World 3 | 25/127 | `connect 111.231.57.179:8312` |
+| DDNet CHN5 上海 - DDmaX.Next 古典 | 0 KBeeeR S - 1 | 25/127 | `connect 118.25.11.154:8304` |
+| DDNet RUS - Novice | Linear | 24/127 | `connect 46.174.54.240:8397` |
+| DDNet RUS - Novice | Kobra | 23/127 | `connect 46.174.54.240:8319` |
+| DDNet RUS - BLOCKER #5 | Copy Love Box | 23/127 | `connect 46.174.54.240:8391` |
+| DDNet USA2 - Novice | Chicken Pie 2 | 21/127 | `connect 178.156.157.251:8303` |
+| DDNet CHN2 南京 - Moderate 中阶 | Yun Gu | 18/127 | `connect 118.195.193.227:8304` |
 | Multeasymap Turkey | Multeasymap | 18/64 | `connect 151.245.112.90:8305` |
-| /*KoG*/ BRA #4 - Extreme Gores [kog.tw] | Race_69 | 18/63 | `connect 172.233.25.72:8306` |
-| GameUp / Block / +МЕГА x2.5 +DUELS | Copy Love Box Mega | 17/127 | `connect 5.188.138.176:8310` |
-| DDNet RUS - BLOCKER #2 | Copy Love Box | 17/127 | `connect 46.174.54.240:8301` |
-| DDNet RUS - Brutal | Grandma | 17/127 | `connect 46.174.54.240:8341` |
-| DDNet RUS - Novice | Linear | 16/127 | `connect 46.174.54.240:8412` |
-| DDNet USA4 - Novice | BlueChaos | 15/127 | `connect 5.78.113.138:8306` |
-| Legit Network [MSK] №23 - Hard Gores | XmasMove | 15/128 | `connect 37.230.162.104:8322` |
-| DDNet GER - DDmaX.Next | o_O | 14/127 | `connect 45.141.57.22:8337` |
-| [A] /*KoG*/ GER3 #21 - Insane Gores [kog.tw] | Green | 14/63 | `connect 45.141.57.45:8320` |
-| DDNet RUS - Brutal | Stronghold | 14/127 | `connect 46.174.54.240:8381` |
-| TeeUnion / Block / Meow / #1 | Copy Love Box 2s | 13/127 | `connect 37.230.228.206:8500` |
-| DDNet GER - Novice | Multeasymap | 13/127 | `connect 45.141.57.22:8376` |
-| DDNet RUS - Novice | Kobra 3 | 13/127 | `connect 46.174.54.240:8351` |
-| DDNet CHN3 宁波 - Novice 简单 | Kobra 4 | 13/127 | `connect 114.66.25.213:8309` |
-| DDNet RUS - Dummy | Mulberry | 12/127 | `connect 46.174.54.240:8311` |
-| DDNet GER - Brutal | cimininxi | 11/127 | `connect 45.141.57.22:8358` |
-| TeeFusion RUS / Block / Multeasy | Multeasymap TF | 11/127 | `connect 46.174.48.103:51012` |
-| DDNet USA1 - Novice | Planet Mars | 11/127 | `connect 74.91.126.203:8298` |
-| fng | fng | 10/32 | `connect 51.89.23.241:8338` |
-| DDNet POL - Insane | Mult0map | 10/127 | `connect 57.128.201.180:8298` |
-| Legit Network [MSK] №8 - Hard Gores | Danil4Syltoox | 9/128 | `connect 37.230.162.104:8307` |
-| [X2] МЕДЛЕННЫЙ ГОРЕС / SLOW GORES / RUS5 | 5^2 | 9/128 | `connect 37.230.228.124:8405` |
-| [A] /*KoG*/ GER3 #23 - Insane Gores [kog.tw] | rawensawa4wade | 9/63 | `connect 45.141.57.45:8322` |
-| DDNet RUS - Event | 2 Days in the back | 9/127 | `connect 46.174.54.240:8333` |
-| DDNet RUS - Novice | Linear | 9/127 | `connect 46.174.54.240:8397` |
-| [A] /*KoG*/ GER3 #26 - Extreme Gores [kog.tw] | KrumpleeWorld | 8/63 | `connect 45.141.57.45:8325` |
-| DDNet RUS - Brutal | Highlife | 8/127 | `connect 46.174.54.240:8328` |
-| DDNet RUS - Dummy | For You | 8/127 | `connect 46.174.54.240:8364` |
-| DDNet POL - Brutal | Simple Down 4 | 8/127 | `connect 57.128.201.180:8316` |
-| [A] EGO / RUS / #13 / Hard Gores [eternal-gores.com] | Bubbly1 | 7/64 | `connect 37.230.228.223:8313` |
-| [A] /*KoG*/ GER3 #15 - Insane Gores [kog.tw] | Reminder | 7/63 | `connect 45.141.57.45:8314` |
+| DDNet CHN6 上海 - Novice 简单 | Chicken Pie | 17/127 | `connect 111.231.57.179:8319` |
+| [X2] МЕДЛЕННЫЙ ГОРЕС / SLOW GORES / RUS3 | bzw2 | 15/128 | `connect 37.230.228.124:8403` |
+| [A] /*KoG*/ GER3 #9 - Hard Gores [kog.tw] | Doppel | 14/63 | `connect 45.141.57.45:8308` |
+| DDNet RUS - Brutal | Stronghold 4 [Final] | 14/127 | `connect 46.174.54.240:8304` |
+| DDNet CHN6 上海 - Dummy 分身 | Caventure III | 14/127 | `connect 111.231.57.179:8311` |
+| DDNet Taiwan - Moderate | Depressed | 14/127 | `connect 154.223.20.85:8308` |
+| TeeUnion / Block / Ja pierdole / #2 | Copy Love Box 2s | 13/127 | `connect 37.230.228.206:8501` |
+| DDNet CHN4 上海 - Moderate 中阶 | luminati | 12/32 | `connect 43.142.185.61:8298` |
+| DDNet CHN6 上海 - DDmaX.Next 古典 | skynet6 | 12/127 | `connect 111.231.57.179:8321` |
+| [A] EGO / RUS / #6 / Hard Gores [eternal-gores.com] | humik | 11/64 | `connect 37.230.228.223:8306` |
+| DDNet RUS - Oldschool | AiP-Gores | 11/127 | `connect 46.174.54.240:8338` |
+| DDNet CHN6 上海 - Brutal 高阶 | Just Pseudo Fly | 11/127 | `connect 111.231.57.179:8323` |
+| /*KoG*/ BRA #4 - Insane Gores [kog.tw] | Overclocked | 11/63 | `connect 172.233.25.72:8306` |
+| Axiom ⌬ 北京 ✦ 普通 - CHN8 钩累死 | CheatMe | 10/64 | `connect 82.157.121.25:8306` |
+| DDNet CHN3 宁波 - Moderate 中阶 | spirit | 10/127 | `connect 114.66.25.213:8304` |
+| DDNet CHN3 宁波 - Dummy 分身 | Mulberry | 10/127 | `connect 114.66.25.213:8313` |
+| 🌙 MidnighT l Chill & Block: Multeasyblock | MulteasyBlock | 10/64 | `connect 185.192.124.233:5529` |
+| TeeFusion RUS / FNG 1 | FNG TF | 9/128 | `connect 46.174.48.103:52021` |
+| DDNet CHN3 宁波 - Novice 简单 | Epix | 9/127 | `connect 114.66.25.213:8312` |
+| DDNet Brazil - Brutal | Behemoth | 9/127 | `connect 172.233.16.10:8313` |
+| GameUp / Block / +SLOW +МЕГА +DUELS | Copy Love Box Mega | 8/126 | `connect 5.188.138.176:8311` |
+| DDNet Argentina - Brutal | Impel Down | 8/127 | `connect 31.40.212.179:8304` |
+| [A] /*KoG*/ GER3 #5 - Insane Gores [kog.tw] | Ground | 8/63 | `connect 45.141.57.45:8304` |
+| TeeFusion RUS / Block / Multeasy | Multeasymap TF | 8/128 | `connect 46.174.48.103:51012` |
+| DDNet RUS - BLOCKER #1 | Copy Love Box | 8/127 | `connect 46.174.54.240:8299` |
+| DDNet RUS - Brutal | Lobster Party | 8/127 | `connect 46.174.54.240:8316` |
+| DDNet RUS - Novice | Kobra 2 | 8/127 | `connect 46.174.54.240:8331` |
+| DDNet RUS - Event | 2 Days in the back | 8/127 | `connect 46.174.54.240:8360` |
